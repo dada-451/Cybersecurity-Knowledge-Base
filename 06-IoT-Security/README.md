@@ -25,11 +25,11 @@
 - ETSI TS 103 701
 - IoT 安全测试用例设计
 
-## 🔬 相关实践项目
+## 🔬 相关实践与规划
 
-- TP-Link TL-WR886N 固件静态安全分析（待添加项目链接）
-- MQTT 通信协议安全测试（计划中）
-- OpenHarmony BSP 与硬件适配调试（待添加项目链接）
+- [TP-Link TL-WR886N 固件静态安全分析](../11-Projects/TP-Link-WR886N-Firmware-Security/)
+- MQTT 通信协议安全测试（规划中，尚未开展实验）
+- [OpenHarmony BSP 与硬件适配调试](../11-Projects/OpenHarmony-BSP-Adaptation/)
 
 ## 📝 维护说明
 
